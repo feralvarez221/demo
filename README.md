@@ -19,7 +19,7 @@ Aplicación web funcional para una municipalidad que necesita publicar informaci
 
 ## Guía rápida para usarlo en su PC
 
-La carpeta del proyecto en este entorno es `/workspace/demo`; esa carpeta completa se descarga o se copia a la PC. Si su plataforma tiene panel de archivos, descargue `/workspace/demo` como ZIP; si tiene terminal, puede crear un paquete con `cd /workspace && tar -czf portal-municipal.tar.gz demo`. Si quiere ejecutarlo en Windows, use `iniciar-windows.bat`. En Linux o macOS, use `./iniciar-linux-mac.sh`. También puede abrir la carpeta en Visual Studio Code con **File > Open Folder**. La guía completa está en `INSTALACION-PC.md`.
+La carpeta del proyecto en este entorno es `/workspace/demo`; esa carpeta completa se descarga o se copia a la PC. Si su plataforma tiene panel de archivos, descargue `/workspace/demo` como ZIP; si no aparece ningún panel pero tiene terminal, cree un paquete con `cd /workspace && zip -r portal-municipal.zip demo -x 'demo/.git/*'` o con `cd /workspace && tar -czf portal-municipal.tar.gz demo`. Si tampoco tiene terminal ni panel, necesitará subir el proyecto a GitHub/GitLab o pedir que le entreguen `/workspace/demo` como ZIP. Si quiere ejecutarlo en Windows, use `iniciar-windows.bat`. En Linux o macOS, use `./iniciar-linux-mac.sh`. También puede abrir la carpeta en Visual Studio Code con **File > Open Folder**. La guía completa está en `INSTALACION-PC.md`.
 
 ## Configuración
 

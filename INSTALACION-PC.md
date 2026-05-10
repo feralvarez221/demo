@@ -41,6 +41,27 @@ Depende de cómo esté abriendo este proyecto:
    Luego descargue el archivo `portal-municipal.tar.gz`, descomprímalo en su PC y renombre la carpeta si desea, por ejemplo a `PortalMunicipal`.
 3. **Si el proyecto está en GitHub o en un repositorio**, abra el repositorio y use **Code > Download ZIP**. Después descomprima el ZIP en su PC.
 
+### Si no aparece ningún panel de archivos
+
+En algunas plataformas no existe un botón visible para descargar archivos. En ese caso tiene estas alternativas:
+
+1. **Crear un ZIP desde la terminal de este entorno** si la plataforma permite ejecutar comandos:
+
+   ```bash
+   cd /workspace && zip -r portal-municipal.zip demo -x 'demo/.git/*' 'demo/data/*.json' 'demo/public/uploads/*.pdf' 'demo/public/uploads/*/*.pdf'
+   ```
+
+   Si `zip` no está instalado, use:
+
+   ```bash
+   cd /workspace && tar -czf portal-municipal.tar.gz demo
+   ```
+
+2. **Subirlo a un repositorio Git**, por ejemplo GitHub, GitLab o Bitbucket. Después, en su PC, puede descargarlo con **Code > Download ZIP** o con `git clone`.
+3. **Pedir a quien administra la plataforma** que le entregue el contenido de `/workspace/demo` como archivo `.zip`. En entornos tipo API o chat, a veces no hay descarga directa desde la conversación.
+
+Si no tiene panel de archivos, terminal, Git ni forma de recibir un ZIP, entonces no hay un canal técnico para descargar automáticamente esta carpeta desde aquí; habría que recrear el proyecto en su PC copiando los archivos manualmente o publicarlo primero en un repositorio.
+
 Lo importante es que al descomprimir o copiar, la carpeta final contenga `server.js`, `package.json`, `public`, `data` e `iniciar-windows.bat`.
 
 ## 3. Copiar el proyecto a su PC
